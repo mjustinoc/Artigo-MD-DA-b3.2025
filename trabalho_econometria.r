@@ -14,7 +14,7 @@ salvar <- function(tabela, nome) {
 }
 
 # Importação dos dados
-base <- read_excel('C:/Users/pecam/OneDrive/Documentos/base_econo.xlsx', skip = 3, na = c("", "-"),
+base <- read_excel('base_econo.xlsx', skip = 3, na = c("", "-"),
                    col_types = "text", .name_repair = "minimal")
 names(base) <- trimws(sub("[\r\n].*", "", names(base)))
 colunas <- c("Nome", "Setor NAICS", "Valor Mercado", "Patrim Liq", "Div Tt Bruta",
